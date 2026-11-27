@@ -1,0 +1,108 @@
+{
+  "project_title": "The Ethiopian Who Changed the World by Accident",
+  "total_duration_seconds": 74,
+  "aspect_ratio": "16:9",
+  "character_bible": {
+    "kaldi": "Kaldi, a young Ethiopian man in his early twenties with short tightly curled black hair, warm medium-dark brown skin, a lean build, wearing a handwoven off-white cotton gabi wrap with a subtle woven border and carrying a weathered dark wooden herding staff.",
+    "goats": "The same herd of live-action Ethiopian highland goats with cream, tan, and dark brown coats, short curved horns, and floppy ears, led by a distinctive light-tan goat with a dark brown patch on its right shoulder and a spotted brown-and-white goat.",
+    "visual_style": "Live-action 35mm anamorphic cinema film still, natural organic textures, realistic lighting, consistent film grain, photorealistic, no text."
+  },
+  "scenes": [
+    {
+      "id": "SCENE_01",
+      "duration": 6,
+      "image_prompt": "Wide live-action 35mm anamorphic film still of lush green Ethiopian highland mountains at sunrise with soft morning mist drifting across terraced valleys. Kaldi, a young Ethiopian man in his early twenties with short tightly curled black hair, warm medium-dark brown skin, and a lean build, wearing a handwoven off-white cotton gabi wrap and holding a weathered dark wooden herding staff, walks calmly beside his herd of cream, tan, and dark brown highland goats, including the light-tan goat with a dark brown shoulder patch and the spotted brown-and-white goat, along a dewy dirt path. Golden sunrise light, natural film grain, photorealistic, no text.",
+      "motion_prompt": "The camera glides slowly across the mist-covered hills as Kaldi and his goats walk calmly from left to right.",
+      "narration": "ድሮ ድሮ በውብ የኢትዮጵያ ተራራማ አካባቢዎች ካልዲ የሚባል ወጣት የፍየል እረኛ ይኖር ነበር። ካልዲ ሰላማዊና የተረጋጋ ሕይወት የሚመራ የዋህ ወጣት ነበር። የዕለት ተዕለት ተግባሩም የተለመደና የተረጋጋ ነበር፦ ፍየሎቹን ማሰማራት፣ ሳር እንዲግጡ ማድረግ እና ወደ ቤት መመለስ።",
+      "music_cue": "Soft, peaceful Ethiopian krar melody accompanied by morning birdsong and a gentle breeze."
+    },
+    {
+      "id": "SCENE_02",
+      "duration": 6,
+      "image_prompt": "Medium live-action 35mm anamorphic film shot on the same sunlit Ethiopian highland meadow. In the mid-ground, the same herd of cream, tan, and dark brown highland goats—including the light-tan goat with a dark brown shoulder patch and the spotted brown-and-white goat—suddenly leap high into the air and kick playfully while Kaldi, the same young Ethiopian man in his early twenties with short tightly curled black hair, warm medium-dark brown skin, and the off-white cotton gabi wrap and wooden herding staff, stands in the foreground looking at them with wide eyes and amazed expression. Bright natural daylight, photorealistic, no text.",
+      "motion_prompt": "As goats bound high in the background, the camera quickly pushes in on Kaldi's amazed face.",
+      "narration": "አንድ ቀን ግን አንድ ያልተለመደ ነገር ተከሰተ። ፍየሎቹ እንግዳ ባህሪ ማሳየት ጀመሩ። በሰላም ሳር ከመብላት ይልቅ ልክ የዩኒቨርሲቲ መግቢያ ውጤታቸውን እንደሰሙ ተማሪዎች መዝለል ጀመሩ!",
+      "music_cue": "Sudden comical music stop, immediately replaced by an upbeat, lively masinko and drum rhythm."
+    },
+    {
+      "id": "SCENE_03",
+      "duration": 5,
+      "image_prompt": "Wide live-action 35mm anamorphic film shot in the same sunny Ethiopian highland pasture with scattered acacia trees. The light-tan goat with a dark brown shoulder patch and the spotted brown-and-white goat, along with the rest of the cream and brown highland herd, sprint energetically across the grass and leap onto a large rock while Kaldi, the same young Ethiopian man in his early twenties with short tightly curled black hair, warm medium-dark brown skin, off-white cotton gabi wrap, and wooden herding staff, stands nearby scratching his head in disbelief. Natural daylight, photorealistic, no text.",
+      "motion_prompt": "The camera tracks alongside two goats sprinting across the grass and leaping onto a large rock.",
+      "narration": "በየቦታው ይሮጡ፣ ይጨፍሩ እና ይወጡ ነበር። ካልዲ ተመለከታቸውና እንዲህ ብሎ አሰበ፦ 'እነዚህ እንስሳት ምን ቢበሉ ነው? እኔ እንኳን ይህን ያህል ጉልበት የለኝም!'",
+      "music_cue": "Lively eskista rhythm matching the goats' energetic movement."
+    },
+    {
+      "id": "SCENE_04",
+      "duration": 6,
+      "image_prompt": "Over-the-shoulder live-action 35mm film close-up of Kaldi—the same young Ethiopian man in his early twenties with short tightly curled black hair, warm medium-dark brown skin, and off-white cotton gabi wrap—kneeling beside a dense wild coffee shrub covered in bright red coffee cherries. The light-tan goat with a dark brown shoulder patch stands right beside him chewing red cherries from a low branch. Warm natural daylight, shallow depth of field, photorealistic, no text.",
+      "motion_prompt": "As Kaldi reaches curiously toward the bright red berries, the camera slowly pushes in on the cherries.",
+      "narration": "ፍየሎቹን ተከትሎ ሲሄድ ከአንድ ልዩ ዛፍ ላይ ትናንሽ ቀያይ ፍሬዎችን ሲበሉ እንደነበር ደረሰበት። ካልዲም በጉጉት ለማጣራት ወሰነ።",
+      "music_cue": "Music softens into a slow, curious krar motif."
+    },
+    {
+      "id": "SCENE_05",
+      "duration": 6,
+      "image_prompt": "Close-up live-action film shot of Kaldi—the exact same young Ethiopian man in his early twenties with short tightly curled black hair, warm medium-dark brown skin, and off-white cotton gabi wrap—holding and tasting a ripe red coffee cherry as his eyes widen with sudden energy, alertness, and excitement. Soft natural highland background, authentic skin texture, photorealistic, no text.",
+      "motion_prompt": "The camera pushes in quickly on Kaldi's face as his expression shifts from doubt to bright energy and excitement.",
+      "narration": "እሱም ጥቂት ፍሬዎችን ቀመሰ። እናም በድንገት ከፍተኛ ጉልበት ተሰማው!",
+      "music_cue": "Rising, bright washint and begena melody with an energetic drum beat."
+    },
+    {
+      "id": "SCENE_06",
+      "duration": 6,
+      "image_prompt": "Live-action 35mm split-screen film composition. Left side shows a muted, dim table with a modern espresso machine, coffee cup, and energy drink cans. Right side shows sunlit Ethiopian highland nature with lush wild coffee bushes and the same cream, tan, and brown highland goats grazing peacefully in warm golden light. Realistic film photography, photorealistic, no text.",
+      "motion_prompt": "A smooth transition from the muted modern items on the left to lush Ethiopian nature on the right.",
+      "narration": "በሚያሳዝን ሁኔታ በዚያን ጊዜ ኤሌክትሪክ፣ የቡና ማሽን፣ ስታርባክስም እና የኢነርጂ መጠጦች አልነበሩም። ኢትዮጵያ ግን ከዚያ የሚበልጥ ነገር ነበራት፦ ተፈጥሮ።",
+      "music_cue": "Light comedic tune transitions into a warm, expansive traditional arrangement."
+    },
+    {
+      "id": "SCENE_07",
+      "duration": 7,
+      "image_prompt": "Warm live-action 35mm film still inside a candlelit stone Ethiopian monastery. Two Ethiopian monks in dark traditional robes and headwraps sit beside a glowing charcoal brazier, brewing coffee in a black clay jebena, pouring into small cups, and reading parchment manuscripts wide awake by warm candlelight. Rich shadows and realistic textures, photorealistic, no text.",
+      "motion_prompt": "The camera slowly pushes past flickering beeswax candles toward a monk sipping coffee wide awake.",
+      "narration": "እንደ ታዋቂው አፈ ታሪክ፣ ይህ ግኝት ውሎ አድሮ ወደ መነኮሳት ደረሰ፤ እነሱም በረጅም ጸሎት ወቅት እንቅልፍ እንዳይወስዳቸው በፍሬዎቹ ላይ ሙከራ አደረጉ። እስቲ አስቡት!",
+      "music_cue": "Calm, contemplative washint melody paired with soft begena."
+    },
+    {
+      "id": "SCENE_08",
+      "duration": 6,
+      "image_prompt": "Live-action 35mm two-part split film frame. Left side shows tired office workers in casual business attire yawning at desks in dim light. Right side shows the exact same cream, tan, and dark brown Ethiopian highland goats—including the light-tan goat with a dark brown shoulder patch and the spotted brown-and-white goat—standing alert and lively beside wild coffee bushes in bright morning sunlight. Photorealistic, no text.",
+      "motion_prompt": "The camera pans from yawning workers on one side to proud goats strutting near coffee trees on the other.",
+      "narration": "የተቀረው ዓለም ሳይተኛ ለመቆየት ሲታገል፣ የኢትዮጵያ ፍየሎች የምርታማነትን ሚስጥር አስቀድመው አግኝተውት ነበር። ቡናም የኢትዮጵያ ታላቅ ባህላዊ ስጦታ ሆኖ ለዓለም የተበረከተው በዚህ መልኩ ነው።",
+      "music_cue": "Upbeat, celebratory traditional melody returning with applause."
+    },
+    {
+      "id": "SCENE_09",
+      "duration": 7,
+      "image_prompt": "Live-action 35mm four-panel film montage with consistent warm natural color grading: a commuter walking briskly with a coffee cup, colleagues in a morning office meeting holding mugs, a student studying late at a desk with a coffee mug, and a person holding a large ceramic mug up in front of their face at a dining table to avoid chatting. Photorealistic, no text.",
+      "motion_prompt": "The camera moves briskly across the four panels and settles on the person peeking behind the coffee cup.",
+      "narration": "ዛሬ ቡና በመላው ዓለም ይዘወተራል። ሰዎች ከሥራ በፊት፣ በስብሰባ ወቅት፣ ሲያጠኑ እና አንዳንዴም ከቤተሰቦቻቸው ጋር ላለማውራት ሲሉ ይጠጡታል።",
+      "music_cue": "Brisk traditional rhythm with a modern edge, ending on a comedic pause."
+    },
+    {
+      "id": "SCENE_10",
+      "duration": 6,
+      "image_prompt": "Close-up live-action 35mm film shot of an Ethiopian coffee ceremony. An Ethiopian woman in her thirties wearing a white woven habesha kemis with colorful tibeb border and her hair neatly braided roasts green coffee beans in a metal pan over glowing embers beside a smoking clay incense burner and fresh green ketema grass on the floor. Warm natural light, photorealistic, no text.",
+      "motion_prompt": "The camera slowly pushes in as frankincense smoke rises and coffee beans roll in the roasting pan.",
+      "narration": "በኢትዮጵያ ግን ቡና ከመጠጥ በላይ ነው። ወዳጅነት፣ እንግዳ ተቀባይነት፣ ጨዋታ እና ባህል ነው። ደግሞም አንድ ኢትዮጵያዊ ለቡና ሲጋብዝህ ከአምስት ደቂቃ በኋላ እወጣለሁ ብለህ እንዳትጠብቅ።",
+      "music_cue": "Slowed, warm krar and washint arrangement layered with the sound of roasting beans."
+    },
+    {
+      "id": "SCENE_11",
+      "duration": 8,
+      "image_prompt": "Warm live-action 35mm film shot inside a cozy Ethiopian living room. The same woman in a white woven habesha kemis with colorful tibeb border and two Ethiopian friends in relaxed casual clothes sit around a low table with small porcelain coffee cups, a black clay jebena pot, and a bowl of popcorn, smiling and talking warmly together. Natural indoor light, photorealistic, no text.",
+      "motion_prompt": "The camera orbits slowly around the table as friends raise their cups and laugh together.",
+      "narration": "ሦስት ዙር አለው። የመጀመሪያው ሲኒ ያነቃሃል። ሁለተኛው ምቾት ይሰጥሃል። በሦስተኛው ደግሞ ስለ ፖለቲካ፣ ስለ ቤተሰብ ችግር፣ ስለ ኢኮኖሚ እና ስለ ሌላ ሰው ትዳር ተወያይተህ ትጨርሳለህ።",
+      "music_cue": "Gentle, convivial traditional melody with warm laughter."
+    },
+    {
+      "id": "SCENE_12",
+      "duration": 5,
+      "image_prompt": "Wide live-action 35mm anamorphic closing shot at sunset over Ethiopian highland mountains and a warm courtyard gathering where the woman in the habesha kemis and friends share coffee, while the distinctive light-tan goat with a dark brown shoulder patch and the spotted brown-and-white goat look calmly toward the scene in golden sunset light. Photorealistic, no text.",
+      "motion_prompt": "The camera pulls back to reveal the full landscape as the goat looks toward the lens and the closing beat lands.",
+      "narration": "ይህ ሁሉ የሆነው አንድ ቀን ጠዋት በተለመደው መንገድ መሆን ባልቻሉ ጥቂት ፍየሎች ምክንያት ነው! ኢትዮጵያ፦ ፍየሎቿ እንኳን ዓለምን ለመቀየር ያገዙባት ሀገር።",
+      "music_cue": "Grand, joyful closing traditional Ethiopian ensemble with krar, washint, and celebratory percussion."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+/kaggle/working/
+/kaggle/input/
+/output/
+/assets/
+*.mp4
+*.wav
+*.m4a
+*.srt
+*.json
+*.md
+!.gitignore
+!README.md
+!config.yaml
+!requirements.txt
+!pyproject.toml
+!DESIGN.md
+!storyboard.json
+
+# Cache
+.filmmaker_cache/
+.cache/
+__pycache__/
+
+# Logs
+*.log
+wandb/
+
+# Model weights (downloaded at runtime)
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Temporary files
+tmp/
+temp/
+*.tmp

@@ -1,0 +1,37 @@
+# Core ML / Generative AI
+torch>=2.1.0
+torchvision>=0.16.0
+torchaudio>=2.1.0
+diffusers>=0.25.0
+transformers>=4.36.0
+accelerate>=0.25.0
+safetensors>=0.4.0
+
+# Image / Video Processing
+Pillow>=10.0.0
+imageio>=2.34.0
+imageio-ffmpeg>=0.4.9
+
+# Audio Processing
+numpy>=1.24.0
+scipy>=1.11.0
+librosa>=0.10.0
+
+# Text Processing
+ftfy>=6.1.0
+
+# Configuration
+PyYAML>=6.0.1
+
+# Utilities
+tqdm>=4.66.0
+rich>=13.0.0
+
+# Optional: TTS Engines (uncomment as needed)
+# TTS>=0.22.0              # Coqui TTS
+# elevenlabs>=0.3.0        # ElevenLabs API
+# gTTS>=2.4.0              # Google TTS
+
+# Optional: Additional Video Models
+# xformers>=0.0.23         # Memory-efficient attention
+# opencv-python>=4.8.0     # OpenCV for video analysis

@@ -1,0 +1,92 @@
+# Filmmaker Pipeline Configuration — Test/Local Version
+
+pipeline:
+  enable_wan_i2v: false  # Disable for testing without diffusers
+  overwrite_clips: false
+  overwrite_images: false
+  overwrite_narration: false
+  overwrite_music: false
+  force_rebuild: false
+  stages:
+    - storyboard
+    - images
+    - narration
+    - video
+    - music
+    - assembly
+
+models:
+  wan_model_id: "Wan-AI/Wan2.2-TI2V-5B-Diffusers"
+  ace_model_id: "ACE-Step/acestep-v15-xl-turbo-diffusers"
+  wan_num_inference_steps: 20
+  wan_guidance_scale: 4.5
+  ace_num_inference_steps: 8
+  ace_shift: 3.0
+
+video:
+  fps: 24
+  i2v_width: 832
+  i2v_height: 480
+  ffmpeg_width: 1280
+  ffmpeg_height: 720
+  min_frames: 17
+  use_interpolation: true
+  use_static_fallback: true
+
+audio:
+  sample_rate: 48000
+  duration_tolerance: 0.15
+  bgm_base_volume: 0.35
+  sidechain_threshold: 0.025
+  sidechain_ratio: 6.0
+  sidechain_attack: 15
+  sidechain_release: 350
+  loudnorm_i: -16
+  loudnorm_tp: -1.5
+  loudnorm_lra: 11
+
+paths:
+  # Use local test paths
+  raw_json: "storyboard.json"
+  working_dir: "test_working"
+  images_dir: null
+  narration_dir: null
+  fonts_dir: "test_working/fonts"
+
+gpu:
+  pytorch_cuda_alloc_conf: "expandable_segments:True"
+  enable_cpu_offload: true
+  enable_vae_slicing: true
+  enable_vae_tiling: true
+  empty_cache_between_scenes: true
+
+subtitles:
+  font_size: 22
+  primary_color: "&H00FFFFFF"
+  outline_color: "&H80000000"
+  outline_width: 2
+  shadow: 1
+  alignment: 2
+  ethiopic_fonts:
+    - "Noto Sans Ethiopic"
+    - "Abyssinica SIL"
+    - "NotoSansEthiopic-Regular"
+    - "AbyssinicaSIL-Regular"
+
+cache:
+  enabled: true
+  manifest_path: ".cache/cache_manifest.json"
+  key_length: 16
+
+output:
+  rough_cut: "rough_cut.mp4"
+  final_film: "final_film.mp4"
+  subtitles_srt: "subtitles.srt"
+  experiments_md: "EXPERIMENTS.md"
+  failures_md: "FAILURES.md"
+  telemetry_json: "orchestrator_run.json"
+
+logging:
+  level: "INFO"
+  console_colors: true
+  progress_bars: true
